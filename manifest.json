@@ -1,0 +1,42 @@
+{
+  "name": "Digital Closet",
+  "short_name": "Closet",
+  "description": "Your premium digital wardrobe — organise, style, repeat.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "categories": ["lifestyle", "fashion"],
+  "icons": [
+    { "src": "icons/icon-72.png",    "sizes": "72x72",   "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-144.png",   "sizes": "144x144", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-apple.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png",   "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-256.png",   "sizes": "256x256", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png",   "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png",   "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Clothing", "short_name": "Add",
+      "description": "Add a new clothing item", "url": "./index.html",
+      "icons": [{ "src": "icons/icon-add.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Generate Outfit", "short_name": "Outfit",
+      "description": "Generate a random outfit", "url": "./index.html",
+      "icons": [{ "src": "icons/icon-outfit.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Saved Looks", "short_name": "Saved",
+      "description": "View your saved outfits", "url": "./index.html",
+      "icons": [{ "src": "icons/icon-saved.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Stats", "short_name": "Stats",
+      "description": "View wardrobe statistics", "url": "./index.html",
+      "icons": [{ "src": "icons/icon-stats.png", "sizes": "96x96", "type": "image/png" }]
+    }
+  ]
+}
